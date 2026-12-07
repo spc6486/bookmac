@@ -21,13 +21,14 @@ The manufacturer string is inherited from the QMK keyboard folder name. Change `
 
 The key with the "enter" legend on the bottom row (R4C12) is `TG(_FN)`, a layer **toggle**: press once to enter the Fn layer, again to leave it. Right option sends Right Alt.
 
+The physical Command key sends Left Control on both layers. To use it as Command in SheepShaver or Basilisk II, map SDL Left Control (224) to Mac Command (55) in the emulator’s keycode file.
+
 On the Fn layer:
 
 - number row → F1–F12
 - `` ` `` / `~` → Esc
 - W / A / S / D → arrow keys
 - Backspace → Delete
-- Command → Left Control
 
 ## Building
 
@@ -39,6 +40,8 @@ qmk compile -kb apple/bookmac_prototype -km via
 ```
 
 The keymap folder is named `via` for historical reasons; it does not enable VIA.
+
+The checked-in hex was built with [QMK `261e936c`](https://github.com/qmk/qmk_firmware/commit/261e936c14c7b732a2fd6c9bd2a5ac4f405a987f) and AVR GCC 9.4.0.
 
 ## Flashing
 
